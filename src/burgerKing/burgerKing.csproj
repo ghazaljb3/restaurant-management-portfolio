@@ -1,0 +1,314 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{4A9BF34D-CD79-4F11-BD99-C22168ED4A78}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>burgerKing</RootNamespace>
+    <AssemblyName>burgerKing</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <LangVersion>7.3</LangVersion>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="addDeliveryMan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="addDeliveryMan.Designer.cs">
+      <DependentUpon>addDeliveryMan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="addProduct.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="addProduct.Designer.cs">
+      <DependentUpon>addProduct.cs</DependentUpon>
+    </Compile>
+    <Compile Include="allDeliveryMen.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="allDeliveryMen.Designer.cs">
+      <DependentUpon>allDeliveryMen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="branches.cs" />
+    <Compile Include="branchesDB.cs" />
+    <Compile Include="currentDeliveryManDetailsPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="currentDeliveryManDetailsPage.Designer.cs">
+      <DependentUpon>currentDeliveryManDetailsPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="currentDeliveryPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="currentDeliveryPage.Designer.cs">
+      <DependentUpon>currentDeliveryPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="deliveryManDB.cs" />
+    <Compile Include="deliveryMen.cs" />
+    <Compile Include="LogInPageDeliveryMancs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LogInPageDeliveryMancs.Designer.cs">
+      <DependentUpon>LogInPageDeliveryMancs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="median.cs" />
+    <Compile Include="medianDB.cs" />
+    <Compile Include="olderOrders.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="olderOrders.Designer.cs">
+      <DependentUpon>olderOrders.cs</DependentUpon>
+    </Compile>
+    <Compile Include="order.cs" />
+    <Compile Include="orderDB.cs" />
+    <Compile Include="productsForManagers.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="productsForManagers.Designer.cs">
+      <DependentUpon>productsForManagers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="currentWorkerDetailsPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="currentWorkerDetailsPage.Designer.cs">
+      <DependentUpon>currentWorkerDetailsPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="customerSignIn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="customerSignIn.Designer.cs">
+      <DependentUpon>customerSignIn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="addworker.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="addworker.Designer.cs">
+      <DependentUpon>addworker.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="allWorkers.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="allWorkers.Designer.cs">
+      <DependentUpon>allWorkers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="currentCustomerDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="currentCustomerDetails.Designer.cs">
+      <DependentUpon>currentCustomerDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LogInPageCustomer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LogInPageCustomer.Designer.cs">
+      <DependentUpon>LogInPageCustomer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="managerDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="managerDetails.Designer.cs">
+      <DependentUpon>managerDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LogInPageManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LogInPageManager.Designer.cs">
+      <DependentUpon>LogInPageManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="pproduct.cs" />
+    <Compile Include="pprroodduuccttss.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="pprroodduuccttss.Designer.cs">
+      <DependentUpon>pprroodduuccttss.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ProductDB.cs" />
+    <Compile Include="LogInPageWorker.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LogInPageWorker.Designer.cs">
+      <DependentUpon>LogInPageWorker.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Connector.cs" />
+    <Compile Include="currentCustomerPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="currentCustomerPage.Designer.cs">
+      <DependentUpon>currentCustomerPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="currentManagerPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="currentManagerPage.Designer.cs">
+      <DependentUpon>currentManagerPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="currentWorkerPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="currentWorkerPage.Designer.cs">
+      <DependentUpon>currentWorkerPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="customer.cs" />
+    <Compile Include="customerDB.cs" />
+    <Compile Include="MainPagee.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainPagee.Designer.cs">
+      <DependentUpon>MainPagee.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Manager.cs" />
+    <Compile Include="ManagerDB.cs" />
+    <Compile Include="ManagerNumbers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ManagerNumbers.Designer.cs">
+      <DependentUpon>ManagerNumbers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Worker.cs" />
+    <Compile Include="WorkerDB.cs" />
+    <EmbeddedResource Include="addDeliveryMan.resx">
+      <DependentUpon>addDeliveryMan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="addProduct.resx">
+      <DependentUpon>addProduct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="allDeliveryMen.resx">
+      <DependentUpon>allDeliveryMen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="currentDeliveryManDetailsPage.resx">
+      <DependentUpon>currentDeliveryManDetailsPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="currentDeliveryPage.resx">
+      <DependentUpon>currentDeliveryPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LogInPageDeliveryMancs.resx">
+      <DependentUpon>LogInPageDeliveryMancs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="olderOrders.resx">
+      <DependentUpon>olderOrders.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="productsForManagers.resx">
+      <DependentUpon>productsForManagers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="currentWorkerDetailsPage.resx">
+      <DependentUpon>currentWorkerDetailsPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="customerSignIn.resx">
+      <DependentUpon>customerSignIn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="addworker.resx">
+      <DependentUpon>addworker.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="allWorkers.resx">
+      <DependentUpon>allWorkers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="currentCustomerDetails.resx">
+      <DependentUpon>currentCustomerDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LogInPageCustomer.resx">
+      <DependentUpon>LogInPageCustomer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="managerDetails.resx">
+      <DependentUpon>managerDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LogInPageManager.resx">
+      <DependentUpon>LogInPageManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="pprroodduuccttss.resx">
+      <DependentUpon>pprroodduuccttss.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LogInPageWorker.resx">
+      <DependentUpon>LogInPageWorker.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="currentCustomerPage.resx">
+      <DependentUpon>currentCustomerPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="currentManagerPage.resx">
+      <DependentUpon>currentManagerPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="currentWorkerPage.resx">
+      <DependentUpon>currentWorkerPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainPagee.resx">
+      <DependentUpon>MainPagee.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManagerNumbers.resx">
+      <DependentUpon>ManagerNumbers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="BurgerKing.mdb">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="PasswordSecurity.cs" />
+    <Compile Include="InputValidation.cs" />
+    <Compile Include="SessionSecurity.cs" />
+    <Compile Include="DemoArtwork.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

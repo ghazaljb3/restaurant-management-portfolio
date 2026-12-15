@@ -1,0 +1,13 @@
+# Keep the reviewed standalone snapshot byte-for-byte stable across checkouts.
+* -text
+
+*.mdb binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+
+# Preserve the original Windows source line endings without Git normalization.
+*.cs -text whitespace=cr-at-eol
+*.resx -text whitespace=cr-at-eol
+*.csproj -text whitespace=cr-at-eol
+*.config -text whitespace=cr-at-eol

@@ -1,0 +1,41 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.exe
+*.dll
+*.pdb
+*.cache
+*.lock
+*.ldb
+
+# Restored third-party packages
+packages/
+*.nupkg
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+
+# Local review scratch and test output
+.portfolio-work/
+TestResults/
+*.laccdb
+
+# Locally regenerated or experimental databases; keep only the reviewed seed.
+*.mdb
+!src/burgerKing/BurgerKing.mdb
+__pycache__/

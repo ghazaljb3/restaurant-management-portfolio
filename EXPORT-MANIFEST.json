@@ -1,0 +1,591 @@
+{
+  "repository": "restaurant-management-portfolio",
+  "description": "Reviewed standalone portfolio snapshot of the original 2022 capstone, with AI-assisted maintenance in December 2026. Original Git history and historical assets excluded. Manifest excludes itself and local/generated files.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "779426bb1e0a984f26e75df7fe641a8138b0246578c04b2469d7677a68712bb6",
+      "bytes": 359
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "85eb7c0c7ece7d1d2e590588d2229bfe3194a4cec24635aff5c7c31ee2364647",
+      "bytes": 484
+    },
+    {
+      "path": "docs/DATABASE.md",
+      "sha256": "63f5cc5945809afdf3b3867a86cca613840e3bdb4bbe4d158936b996ac2b5a45",
+      "bytes": 4065
+    },
+    {
+      "path": "docs/MAINTENANCE-2026.md",
+      "sha256": "47ebf1fa2a1d852fce06a3453226f206b186470c7bfeba30a3be8d11c4441374",
+      "bytes": 4264
+    },
+    {
+      "path": "docs/PORTFOLIO-REVIEW.md",
+      "sha256": "594d041f98003867fe707de1f13bf80bf14e72d0016c16fd15588ac32b57d96d",
+      "bytes": 7859
+    },
+    {
+      "path": "docs/screenshots/customer-cart.png",
+      "sha256": "1043485819dc28002dbbb10cec9eec079217e05a11bdf1d6adf96d14b70740a2",
+      "bytes": 33382
+    },
+    {
+      "path": "docs/screenshots/login-screen.png",
+      "sha256": "11993ed481a0e7df107e6c64d6ceddd8b9f43ae940a44760d96a4e3933e1d5c1",
+      "bytes": 8131
+    },
+    {
+      "path": "docs/screenshots/order-history.png",
+      "sha256": "454b62610532087e5ca9a4a1f41da000a42c8ff05d455a76300279f787dd1c0a",
+      "bytes": 26473
+    },
+    {
+      "path": "docs/screenshots/product-management.png",
+      "sha256": "b666de02cd34cf2ef72c094b9825166b66327ca95ace108ce937fc7791983943",
+      "bytes": 27480
+    },
+    {
+      "path": "docs/screenshots/README.md",
+      "sha256": "f89ae9d05f3f5453cb24598c2f61348e66e24e3e30647290ef9010f1331aad19",
+      "bytes": 1283
+    },
+    {
+      "path": "docs/screenshots/welcome-screen.png",
+      "sha256": "07063593184c4f819de1371b5fb0d8fe4b1c56972c11d23f9b519175c738b079",
+      "bytes": 24970
+    },
+    {
+      "path": "README.md",
+      "sha256": "8a472e83b335f35167ab3fd39c2411845534dfccb490d493f727d761f3359a30",
+      "bytes": 8991
+    },
+    {
+      "path": "scripts/demo-schema.sql",
+      "sha256": "59a48da2242bddaf175f3f812b5220e4943a3d417ec46a5b9b543c7efcc0f16b",
+      "bytes": 2116
+    },
+    {
+      "path": "scripts/export_portfolio.py",
+      "sha256": "f032dfcc989cea547cf3ae491bdbb13553a8330dd7a6a6af32ffd595cc44c812",
+      "bytes": 3428
+    },
+    {
+      "path": "scripts/New-DemoDatabase.ps1",
+      "sha256": "dc26e4197ab25594557c099aa18fcd5a347f5d9e37932af51794b4b44e90eeec",
+      "bytes": 4964
+    },
+    {
+      "path": "src/burgerKing/addDeliveryMan.cs",
+      "sha256": "b46480b4c117986b542d6c5bdfe5eb7e64ce833a35af38f90c9568737a3190bd",
+      "bytes": 2446
+    },
+    {
+      "path": "src/burgerKing/addDeliveryMan.Designer.cs",
+      "sha256": "24000d886f3b28f75a3a5e3ad10a007dabc30b51ffb954138dcc3fc6d1ef4a90",
+      "bytes": 11728
+    },
+    {
+      "path": "src/burgerKing/addDeliveryMan.resx",
+      "sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+      "bytes": 5817
+    },
+    {
+      "path": "src/burgerKing/addProduct.cs",
+      "sha256": "11a83b692e4cbd2431d1d0977c39de044c48cada9c1e03cca438ae9bb49cd535",
+      "bytes": 2199
+    },
+    {
+      "path": "src/burgerKing/addProduct.Designer.cs",
+      "sha256": "8257bfa4ba874f5469b618b2793fec01871e6c86297db696e70ce478a16a2fda",
+      "bytes": 8272
+    },
+    {
+      "path": "src/burgerKing/addProduct.resx",
+      "sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+      "bytes": 5817
+    },
+    {
+      "path": "src/burgerKing/addworker.cs",
+      "sha256": "af6a35bce1243ed0e1b2ef274419f6e1ae248cae714afad5249d473597ed4107",
+      "bytes": 2530
+    },
+    {
+      "path": "src/burgerKing/addworker.Designer.cs",
+      "sha256": "f850404008f35c92ea467f719d067e1767b175e8c15afe26d0a13ce824f55c1b",
+      "bytes": 11815
+    },
+    {
+      "path": "src/burgerKing/addworker.resx",
+      "sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+      "bytes": 5817
+    },
+    {
+      "path": "src/burgerKing/allDeliveryMen.cs",
+      "sha256": "1bf65970069418fae7463f84a3fe7eb1f5f5617644fb32d2eee6bdca3bd04a00",
+      "bytes": 4403
+    },
+    {
+      "path": "src/burgerKing/allDeliveryMen.Designer.cs",
+      "sha256": "5bf2da5091dd3104eedcf049716be7c4d4b72532be37263ca16d08cfa88fb546",
+      "bytes": 12202
+    },
+    {
+      "path": "src/burgerKing/allDeliveryMen.resx",
+      "sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+      "bytes": 5817
+    },
+    {
+      "path": "src/burgerKing/allWorkers.cs",
+      "sha256": "4f5a063d23d4323b4b56596dfa6812295d09d0344cb476937a3a17ae565507c9",
+      "bytes": 4421
+    },
+    {
+      "path": "src/burgerKing/allWorkers.Designer.cs",
+      "sha256": "4ac9b2701034ca99dccbb5ddd42b322fbe4c2b107378835bd2a59347caa56573",
+      "bytes": 12269
+    },
+    {
+      "path": "src/burgerKing/allWorkers.resx",
+      "sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+      "bytes": 5817
+    },
+    {
+      "path": "src/burgerKing/App.config",
+      "sha256": "05f28914d12914a6a5fec2f11e664bafcb4a098005de15c17eaa70faaa948c73",
+      "bytes": 294
+    },
+    {
+      "path": "src/burgerKing/branches.cs",
+      "sha256": "96ba636a4a56ea19e42ec858f7077f6e8f3015ad2b9055d363d3022ab2eae971",
+      "bytes": 799
+    },
+    {
+      "path": "src/burgerKing/branchesDB.cs",
+      "sha256": "310abe1ddd5889c29fc521f4b4853d9369027f6cf91b6fd251e9108c9f3942d1",
+      "bytes": 922
+    },
+    {
+      "path": "src/burgerKing/burgerKing.csproj",
+      "sha256": "57a4b0a23c95fc32fa1fc6eaf77e6652cd2a59d1f04751f977e3d16c3618dbc3",
+      "bytes": 12846
+    },
+    {
+      "path": "src/burgerKing/BurgerKing.mdb",
+      "sha256": "e31289c8a511758340eb28552645c78d3f8a192086ebc0d30aea1574f6a888d5",
+      "bytes": 241664
+    },
+    {
+      "path": "src/burgerKing/Connector.cs",
+      "sha256": "19cbd1a8842aa94800c5d7d3f070c31cc175a11b7897c897ec1d4c3e0ae0a6ac",
+      "bytes": 3176
+    },
+    {
+      "path": "src/burgerKing/currentCustomerDetails.cs",
+      "sha256": "de54eac5e7353db2f973e4d0e81cc81433512759d26f6c16e67c6f880da03834",
+      "bytes": 2670
+    },
+    {
+      "path": "src/burgerKing/currentCustomerDetails.Designer.cs",
+      "sha256": "e7d7b44fe6b3c897245a79d9f7d6e9d2f291639ddd6fd84ef8cdcf87bc41319e",
+      "bytes": 13908
+    },
+    {
+      "path": "src/burgerKing/currentCustomerDetails.resx",
+      "sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+      "bytes": 5817
+    },
+    {
+      "path": "src/burgerKing/currentCustomerPage.cs",
+      "sha256": "ca6bebfed682940334b1820d9ce1908138300de368dfeff3120c2a302f3d936b",
+      "bytes": 2774
+    },
+    {
+      "path": "src/burgerKing/currentCustomerPage.Designer.cs",
+      "sha256": "024dc8226cd07a3537a339b578d4cf4fba0c7aa243e17915de175c9dc63f0a36",
+      "bytes": 14109
+    },
+    {
+      "path": "src/burgerKing/currentCustomerPage.resx",
+      "sha256": "6b0b736a19828b316ad9a9526e1ff763ad9b041829f8aa3724f7d368908d4f93",
+      "bytes": 5945
+    },
+    {
+      "path": "src/burgerKing/currentDeliveryManDetailsPage.cs",
+      "sha256": "a92377f84b4a151385cc1ef6ebc1d11da87d8673382fe8650cc1398fb0a20154",
+      "bytes": 3338
+    },
+    {
+      "path": "src/burgerKing/currentDeliveryManDetailsPage.Designer.cs",
+      "sha256": "8762f96a993e44e8f4f9606d0decd92418ed74e5e5ee2a5340e8acfaa994e163",
+      "bytes": 16073
+    },
+    {
+      "path": "src/burgerKing/currentDeliveryManDetailsPage.resx",
+      "sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+      "bytes": 5817
+    },
+    {
+      "path": "src/burgerKing/currentDeliveryPage.cs",
+      "sha256": "3231ba64b26f88d90a4ce5baaf7d0ffb114a8908fcba05fcad0d82c47596fddb",
+      "bytes": 1369
+    },
+    {
+      "path": "src/burgerKing/currentDeliveryPage.Designer.cs",
+      "sha256": "9c9abfb417c223639434b703a20aafe22d62dedcccb35198d660de7b2acc4131",
+      "bytes": 10710
+    },
+    {
+      "path": "src/burgerKing/currentDeliveryPage.resx",
+      "sha256": "6b0b736a19828b316ad9a9526e1ff763ad9b041829f8aa3724f7d368908d4f93",
+      "bytes": 5945
+    },
+    {
+      "path": "src/burgerKing/currentManagerPage.cs",
+      "sha256": "0f0b4bd9222edbd8f76940fdd656ad47734dda0e383c98948ec8a8d9099cd692",
+      "bytes": 3337
+    },
+    {
+      "path": "src/burgerKing/currentManagerPage.Designer.cs",
+      "sha256": "73dca2cbb6eee21ba61992dc0ab84229d8a25202de40a17397a9f83d3138cb63",
+      "bytes": 15250
+    },
+    {
+      "path": "src/burgerKing/currentManagerPage.resx",
+      "sha256": "6b0b736a19828b316ad9a9526e1ff763ad9b041829f8aa3724f7d368908d4f93",
+      "bytes": 5945
+    },
+    {
+      "path": "src/burgerKing/currentWorkerDetailsPage.cs",
+      "sha256": "9103efeff743d0e8a8572f0460b1d567ed6c1f6f8565627586d4b0176fd97238",
+      "bytes": 3526
+    },
+    {
+      "path": "src/burgerKing/currentWorkerDetailsPage.Designer.cs",
+      "sha256": "777f19e63882974322756ec25b3a4ec87751091e3fbe05c691fd2bd5d4e2f99d",
+      "bytes": 16378
+    },
+    {
+      "path": "src/burgerKing/currentWorkerDetailsPage.resx",
+      "sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+      "bytes": 5817
+    },
+    {
+      "path": "src/burgerKing/currentWorkerPage.cs",
+      "sha256": "4ce537df924f54c935b581c43bd50b3af0e5c87ba5c4522caabdd668bfa3523b",
+      "bytes": 2060
+    },
+    {
+      "path": "src/burgerKing/currentWorkerPage.Designer.cs",
+      "sha256": "cf0a541d72fa803a179f3a5a4c4dceaeff51d1a375369476f9939ce2c9d97bec",
+      "bytes": 10708
+    },
+    {
+      "path": "src/burgerKing/currentWorkerPage.resx",
+      "sha256": "6b0b736a19828b316ad9a9526e1ff763ad9b041829f8aa3724f7d368908d4f93",
+      "bytes": 5945
+    },
+    {
+      "path": "src/burgerKing/customer.cs",
+      "sha256": "52d194ea63ba729e9083fbd234e02a447ff1302063d3cb11986213d70644ad1b",
+      "bytes": 1041
+    },
+    {
+      "path": "src/burgerKing/customerDB.cs",
+      "sha256": "f4665ba6653d57a77702f824647f5ea5f477a30340ce90e4a417cc28b47b99f0",
+      "bytes": 2699
+    },
+    {
+      "path": "src/burgerKing/customerSignIn.cs",
+      "sha256": "7b017e0eec0f868371249706ab697b075617a9358b4a9377d78fd091a3632de4",
+      "bytes": 1552
+    },
+    {
+      "path": "src/burgerKing/customerSignIn.Designer.cs",
+      "sha256": "3b163cffd20fa198d3b5c444467d6d905d09c28b91ae7ee621ca929bb864a799",
+      "bytes": 10127
+    },
+    {
+      "path": "src/burgerKing/customerSignIn.resx",
+      "sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+      "bytes": 5817
+    },
+    {
+      "path": "src/burgerKing/deliveryManDB.cs",
+      "sha256": "963cb203a5d64ec0c98c1641b2170d249e686b333bc66e9c3a1462bbbbdc2a41",
+      "bytes": 3197
+    },
+    {
+      "path": "src/burgerKing/deliveryMen.cs",
+      "sha256": "b65ab92c13b58d59359ba34549e9b04e7cf171c273e9f554fcb5eb572c3f840f",
+      "bytes": 1241
+    },
+    {
+      "path": "src/burgerKing/DemoArtwork.cs",
+      "sha256": "82dfe439a6068ca689371e55e59e0137b94776f1d0d32ddedd981a76b9eed3c2",
+      "bytes": 1980
+    },
+    {
+      "path": "src/burgerKing/InputValidation.cs",
+      "sha256": "37cb34f2e6c194ec122c804520d989398b429a688b32238621775f2ff9646c6a",
+      "bytes": 1933
+    },
+    {
+      "path": "src/burgerKing/LogInPageCustomer.cs",
+      "sha256": "94440293eb2beaff1387e5fd6f79e723fce6e58877b36ad1f4f8390b0ec52e12",
+      "bytes": 2384
+    },
+    {
+      "path": "src/burgerKing/LogInPageCustomer.Designer.cs",
+      "sha256": "a96ccf1d633d8400019f42f175d7478f90fd17b619803c8211af70a135a668ec",
+      "bytes": 7607
+    },
+    {
+      "path": "src/burgerKing/LogInPageCustomer.resx",
+      "sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+      "bytes": 5817
+    },
+    {
+      "path": "src/burgerKing/LogInPageDeliveryMancs.cs",
+      "sha256": "4123345e69aa84025be50497f33f97f4ecf3d0c21c66638ec80f96e90a4f44f1",
+      "bytes": 2320
+    },
+    {
+      "path": "src/burgerKing/LogInPageDeliveryMancs.Designer.cs",
+      "sha256": "8a3e6436027354b20d729095e5d98f14de23c60eda004c4d5d50c6da5ec33b58",
+      "bytes": 7540
+    },
+    {
+      "path": "src/burgerKing/LogInPageDeliveryMancs.resx",
+      "sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+      "bytes": 5817
+    },
+    {
+      "path": "src/burgerKing/LogInPageManager.cs",
+      "sha256": "eeb30fdda07101cea9e547f72f9d88bbe5884c316c4aacb9b7d17d0def9b7fa6",
+      "bytes": 4307
+    },
+    {
+      "path": "src/burgerKing/LogInPageManager.Designer.cs",
+      "sha256": "e8f277334d7b6dcccead5b367e91e5f1405a94db68c8d5aa0a8a9671be3afacf",
+      "bytes": 6576
+    },
+    {
+      "path": "src/burgerKing/LogInPageManager.resx",
+      "sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+      "bytes": 5817
+    },
+    {
+      "path": "src/burgerKing/LogInPageWorker.cs",
+      "sha256": "0de9dae7f56ff0750124ea637c15fe57227f33c9cf4d09f941b7f456e7269d0d",
+      "bytes": 2379
+    },
+    {
+      "path": "src/burgerKing/LogInPageWorker.Designer.cs",
+      "sha256": "26489caa092f2ec9addfb4a0483070863500365a65e5cec5ecde1e9f3cee1b79",
+      "bytes": 7592
+    },
+    {
+      "path": "src/burgerKing/LogInPageWorker.resx",
+      "sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+      "bytes": 5817
+    },
+    {
+      "path": "src/burgerKing/MainPagee.cs",
+      "sha256": "8535b17b2a76d8cc0c053a006a27ef34b57ef6aecb4fa258bbf5491e53f2f2a3",
+      "bytes": 2077
+    },
+    {
+      "path": "src/burgerKing/MainPagee.Designer.cs",
+      "sha256": "0d7dde30723f2a7c49733998ed3466a7d3efca690c406f1acba5cc6b991b42ed",
+      "bytes": 12127
+    },
+    {
+      "path": "src/burgerKing/MainPagee.resx",
+      "sha256": "6b0b736a19828b316ad9a9526e1ff763ad9b041829f8aa3724f7d368908d4f93",
+      "bytes": 5945
+    },
+    {
+      "path": "src/burgerKing/Manager.cs",
+      "sha256": "08661c955bbcde82ceb1d0d9c916b6012d7d39244548b769b70569e94409626f",
+      "bytes": 1233
+    },
+    {
+      "path": "src/burgerKing/ManagerDB.cs",
+      "sha256": "547ce5e852c6c58adff38b5362a55b81eb612233598480e358f70769c304424c",
+      "bytes": 2903
+    },
+    {
+      "path": "src/burgerKing/managerDetails.cs",
+      "sha256": "db6e79c6d11c217278525862dd4752bc102ec793586a25c7432e23c55891da0e",
+      "bytes": 3442
+    },
+    {
+      "path": "src/burgerKing/managerDetails.Designer.cs",
+      "sha256": "4ad1bfae027c1d05f05c8f1974dae5330c94fdc3f9c1e80f544ba8ae5d4aa295",
+      "bytes": 16015
+    },
+    {
+      "path": "src/burgerKing/managerDetails.resx",
+      "sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+      "bytes": 5817
+    },
+    {
+      "path": "src/burgerKing/ManagerNumbers.cs",
+      "sha256": "4bc2a4a67235970af419531e3bee56c00fe73e829a3408630f6ab83f447efe0d",
+      "bytes": 867
+    },
+    {
+      "path": "src/burgerKing/ManagerNumbers.Designer.cs",
+      "sha256": "7e2ca20d0bf5f8bbf2a3b71060211bbe2d0c5c66ebe0a92f5c49fac697a57fba",
+      "bytes": 5053
+    },
+    {
+      "path": "src/burgerKing/ManagerNumbers.resx",
+      "sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+      "bytes": 5817
+    },
+    {
+      "path": "src/burgerKing/median.cs",
+      "sha256": "7f768d2d3154c16cf8ba10e5183300299220493475d7ac04db9a74c44cf797e9",
+      "bytes": 597
+    },
+    {
+      "path": "src/burgerKing/medianDB.cs",
+      "sha256": "607aca6a65e935c878da9a57ea51284b419e8d676adcfbb2b2259403d41db908",
+      "bytes": 939
+    },
+    {
+      "path": "src/burgerKing/olderOrders.cs",
+      "sha256": "ec225dc9b6622f3a5fdb1c4dedafa2506ac8cffff20fe2a9d139e4163726207d",
+      "bytes": 2472
+    },
+    {
+      "path": "src/burgerKing/olderOrders.Designer.cs",
+      "sha256": "8208279217d8302437d93c4c894167ed7a27494505013d0bdf0108622c1b9bcf",
+      "bytes": 9832
+    },
+    {
+      "path": "src/burgerKing/olderOrders.resx",
+      "sha256": "4363cd7d5b8671c72442ce1a1bfc10d64ebd24b2d718b54bd4fcd025e4967298",
+      "bytes": 5817
+    },
+    {
+      "path": "src/burgerKing/order.cs",
+      "sha256": "97da24d01936cde402dcb881bfd770bb2b4d3ca80eaedf12c47a2e63fef198c6",
+      "bytes": 1090
+    },
+    {
+      "path": "src/burgerKing/orderDB.cs",
+      "sha256": "d101eefe36cd57a3175eb222a52b46e5bcced5e55eaaf286a85b114ac5aa0122",
+      "bytes": 6632
+    },
+    {
+      "path": "src/burgerKing/PasswordSecurity.cs",
+      "sha256": "cf2346aee068bd304398410267beca8acc7a380c33a77c54777fa7525caa2afc",
+      "bytes": 2021
+    },
+    {
+      "path": "src/burgerKing/pproduct.cs",
+      "sha256": "44c1a242a5eaa5ea0cbb38a7a0684618aba404791a812f9d990bdd3e3332e2ae",
+      "bytes": 818
+    },
+    {
+      "path": "src/burgerKing/pprroodduuccttss.cs",
+      "sha256": "cdf59ed3792ea24ae4b93324dca23f0ba59480543be6a9b58322f7e2bc88d0eb",
+      "bytes": 8601
+    },
+    {
+      "path": "src/burgerKing/pprroodduuccttss.Designer.cs",
+      "sha256": "e1721785254c3c9568821ff7e016489365d3fca7eca4f17148fb1076a4b49265",
+      "bytes": 15479
+    },
+    {
+      "path": "src/burgerKing/pprroodduuccttss.resx",
+      "sha256": "b98523d07a6c95dd5e69e3f5fa49f9b4e640b4ca8863fb7002abda72c7880cb8",
+      "bytes": 7285
+    },
+    {
+      "path": "src/burgerKing/ProductDB.cs",
+      "sha256": "b4f637bfaf413dce1985c22286f0390d50b929eadc71306403b1050623d58043",
+      "bytes": 1664
+    },
+    {
+      "path": "src/burgerKing/productsForManagers.cs",
+      "sha256": "df51f6549105af6c5caa794441607b0bea050855d904fe7c9ae4021b6db2f9d3",
+      "bytes": 1532
+    },
+    {
+      "path": "src/burgerKing/productsForManagers.Designer.cs",
+      "sha256": "5d3e55ea2a7feab6ef72137bca08ff03e152a08171bbb9c5099690519478c794",
+      "bytes": 6621
+    },
+    {
+      "path": "src/burgerKing/productsForManagers.resx",
+      "sha256": "96633f73d73ac225163a8b9c663d3031a9581292fa98a865aba63d32236fbfce",
+      "bytes": 6551
+    },
+    {
+      "path": "src/burgerKing/Program.cs",
+      "sha256": "9c44ca713f12a76cfafa06879a5854776a554844f894cd70edd42ce20dd77347",
+      "bytes": 1954
+    },
+    {
+      "path": "src/burgerKing/Properties/AssemblyInfo.cs",
+      "sha256": "f62a6914a8d0978f721606e0617f296bc47d90c45f0d8be6bffb994bfe8c1b36",
+      "bytes": 1556
+    },
+    {
+      "path": "src/burgerKing/Properties/Resources.Designer.cs",
+      "sha256": "de90224ce8cb2ec8630f3b7ea645ecca362ce8f5a95b1037c8f0efbd84de643f",
+      "bytes": 2849
+    },
+    {
+      "path": "src/burgerKing/Properties/Resources.resx",
+      "sha256": "134acaaa78633007661fad063fec9684ac44de30c55d13afe7c5ff5ad5dcef8e",
+      "bytes": 5957
+    },
+    {
+      "path": "src/burgerKing/Properties/Settings.Designer.cs",
+      "sha256": "6564c77cfe724adcc72c1a9385e297b84caaeaa9a2f86b19bdb30ec90f4cd1b5",
+      "bytes": 1095
+    },
+    {
+      "path": "src/burgerKing/Properties/Settings.settings",
+      "sha256": "f6a4290723520caddd934b8800319c7ca6cc7eeab647059ec89b7a13b1513265",
+      "bytes": 249
+    },
+    {
+      "path": "src/burgerKing/SessionSecurity.cs",
+      "sha256": "2163c4d0aaefc8a3fa2120ee90ce308ddb2502ec277ebfeced800393fda27200",
+      "bytes": 796
+    },
+    {
+      "path": "src/burgerKing/Worker.cs",
+      "sha256": "9ac9693bcd134b25e6c547ab824ebacd3731afab90bc44452bda75ec63b4e3e0",
+      "bytes": 1231
+    },
+    {
+      "path": "src/burgerKing/WorkerDB.cs",
+      "sha256": "4cbf5af913fb80104eb0b210757191f0bde93cdd4fab853b8aa5081acae87a75",
+      "bytes": 3118
+    },
+    {
+      "path": "src/burgerKing.sln",
+      "sha256": "520f0f76ce907608ce6c29cea57fd7079755ffeb5221678e1933d5422157a7f1",
+      "bytes": 1136
+    },
+    {
+      "path": "tests/PortfolioTests.cs",
+      "sha256": "3c1870319bc68cf86ccec6653c42f23f2355a6db5108d06cafba91528466c940",
+      "bytes": 21184
+    },
+    {
+      "path": "tests/PortfolioTests.csproj",
+      "sha256": "b24616904bc348ae8fe28b93b763ba82672f06ca48e97caa626b2a665f6ece88",
+      "bytes": 1214
+    }
+  ]
+}
